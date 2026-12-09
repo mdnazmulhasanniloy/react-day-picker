@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
-    "start": "node initiate && TYPEDOC_WATCH=true docusaurus start",
-    "build": "node initiate && docusaurus build",
+    "start": "node initiate && node initiate && TYPEDOC_WATCH=true docusaurus start",
+    "build": "node initiate && node initiate && docusaurus build",
     "serve": "docusaurus serve",
     "deploy": "USE_SSH=true docusaurus deploy",
     "clear": "docusaurus clear",

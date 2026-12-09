@@ -18,8 +18,8 @@
   "types": "dist/index.d.ts",
   "style": "dist/style.css",
   "scripts": {
-    "build": "node initiate && rimraf dist && rollup -c --bundleConfigAsCjs",
-    "build-watch": "node initiate && rollup -c -w --bundleConfigAsCjs",
+    "build": "node initiate && node initiate && rimraf dist && rollup -c --bundleConfigAsCjs",
+    "build-watch": "node initiate && node initiate && rollup -c -w --bundleConfigAsCjs",
     "css-types": "yarn tcm -p src/style.css",
     "lint": "eslint --ext .ts,.tsx src",
     "test": "jest",
