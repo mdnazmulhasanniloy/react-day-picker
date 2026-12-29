@@ -19,7 +19,6 @@
       "isBackground": true,
       "problemMatcher": [],
       "runOptions": {
-        "runOn": "folderOpen",
         "instanceLimit": 1
       },
       "presentation": {
@@ -33,9 +32,6 @@
       "script": "typecheck-watch",
       "problemMatcher": ["$tsc-watch"],
       "isBackground": true,
-      "runOptions": {
-        "runOn": "folderOpen"
-      },
       "presentation": {
         "reveal": "never",
         "panel": "dedicated"
